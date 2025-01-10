@@ -1,24 +1,26 @@
 [
     {
-        "char": "魑",
+        "char": "魑", // Character
         "metrics": {
             "accuracy": 0.0,
             "precision": 0.0,
             "recall": 0.0,
             "f1": 0.0
         },
+        "frequency": 0.00531020444287105,
         "train_appearance": 27,
         "test_appearance": 3,
         "num_readings": 2
     },
     {
-        "char": "賁",
+        "char": "賁", // Character
         "metrics": {
             "accuracy": 0.0,
             "precision": 0.0,
             "recall": 0.0,
             "f1": 0.0
         },
+        "frequency": 0.007080272590494733,
         "train_appearance": 16,
         "test_appearance": 4,
         "num_readings": 3
@@ -31,18 +33,20 @@
             "recall": 0.0,
             "f1": 0.0
         },
+        "frequency": 0.0017700681476236833,
         "train_appearance": 46,
         "test_appearance": 1,
         "num_readings": 2
     },
     {
-        "char": "撚",
+        "char": "撚", // Character
         "metrics": {
             "accuracy": 0.0,
             "precision": 0.0,
             "recall": 0.0,
             "f1": 0.0
         },
+        "frequency": 0.008850340738118419,
         "train_appearance": 22,
         "test_appearance": 5,
         "num_readings": 5
@@ -55,6 +59,7 @@
             "recall": 0.0,
             "f1": 0.0
         },
+        "frequency": 0.0017700681476236833,
         "train_appearance": 10,
         "test_appearance": 1,
         "num_readings": 2
@@ -67,6 +72,7 @@
             "recall": 0.0,
             "f1": 0.0
         },
+        "frequency": 0.0017700681476236833,
         "train_appearance": 11,
         "test_appearance": 1,
         "num_readings": 4
@@ -79,6 +85,7 @@
             "recall": 0.0,
             "f1": 0.0
         },
+        "frequency": 0.0017700681476236833,
         "train_appearance": 13,
         "test_appearance": 1,
         "num_readings": 2
@@ -91,6 +98,7 @@
             "recall": 0.0,
             "f1": 0.0
         },
+        "frequency": 0.0017700681476236833,
         "train_appearance": 17,
         "test_appearance": 1,
         "num_readings": 2
@@ -103,6 +111,7 @@
             "recall": 0.0,
             "f1": 0.0
         },
+        "frequency": 0.0017700681476236833,
         "train_appearance": 21,
         "test_appearance": 1,
         "num_readings": 2
@@ -115,8 +124,139 @@
             "recall": 0.0,
             "f1": 0.0
         },
+        "frequency": 0.0017700681476236833,
         "train_appearance": 41,
         "test_appearance": 1,
         "num_readings": 4
+    },
+    {
+        "char": "蔔", // Character
+        "metrics": {
+            "accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        "frequency": 0.0035401362952473666,
+        "train_appearance": 22,
+        "test_appearance": 2,
+        "num_readings": 2
+    },
+    {
+        "char": "簌",
+        "metrics": {
+            "accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        "frequency": 0.0035401362952473666,
+        "train_appearance": 26,
+        "test_appearance": 2,
+        "num_readings": 2
+    },
+    {
+        "char": "蚯",
+        "metrics": {
+            "accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        "frequency": 0.0017700681476236833,
+        "train_appearance": 5,
+        "test_appearance": 1,
+        "num_readings": 2
+    },
+    {
+        "char": "篦", // Character
+        "metrics": {
+            "accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        "frequency": 0.00531020444287105,
+        "train_appearance": 9,
+        "test_appearance": 3,
+        "num_readings": 2
+    },
+    {
+        "char": "糞",
+        "metrics": {
+            "accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        "frequency": 0.0035401362952473666,
+        "train_appearance": 23,
+        "test_appearance": 2,
+        "num_readings": 3
+    },
+    {
+        "char": "坷",
+        "metrics": {
+            "accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        "frequency": 0.0035401362952473666,
+        "train_appearance": 17,
+        "test_appearance": 2,
+        "num_readings": 2
+    },
+    {
+        "char": "沴",
+        "metrics": {
+            "accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        "frequency": 0.0017700681476236833,
+        "train_appearance": 7,
+        "test_appearance": 1,
+        "num_readings": 2
+    },
+    {
+        "char": "獼",
+        "metrics": {
+            "accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        "frequency": 0.0017700681476236833,
+        "train_appearance": 11,
+        "test_appearance": 1,
+        "num_readings": 2
+    },
+    {
+        "char": "窅",
+        "metrics": {
+            "accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        "frequency": 0.0017700681476236833,
+        "train_appearance": 27,
+        "test_appearance": 1,
+        "num_readings": 2
+    },
+    {
+        "char": "愾",
+        "metrics": {
+            "accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        "frequency": 0.0017700681476236833,
+        "train_appearance": 15,
+        "test_appearance": 1,
+        "num_readings": 3
     }
 ]
